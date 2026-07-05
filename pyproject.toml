@@ -1,0 +1,13 @@
+[project]
+name = "adaptabrasil-api"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "dlt[duckdb]>=1.28.1",
+    "marimo>=0.23.13",
+    "pandas>=3.0.3",
+    "polars[pyarrow]>=1.42.1",
+    "pydantic-ai>=2.5.0",
+]
