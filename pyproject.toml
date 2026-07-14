@@ -5,7 +5,7 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
-    "dlt[duckdb]>=1.28.1",
+    "dlt[bigquery]>=1.28.1",
     "httpx>=0.28.1",
     "marimo>=0.23.13",
     "pandas>=3.0.3",

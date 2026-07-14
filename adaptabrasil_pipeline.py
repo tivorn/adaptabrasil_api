@@ -312,7 +312,7 @@ def adaptabrasil_source() -> Any:
 def load_adaptabrasil() -> None:
     pipeline = dlt.pipeline(
         pipeline_name="adaptabrasil",
-        destination="duckdb",
+        destination=dlt.destinations.bigquery(location="US"),
         dataset_name="adaptabrasil_data",
     )
 
